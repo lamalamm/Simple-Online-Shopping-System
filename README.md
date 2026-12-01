@@ -1,4 +1,4 @@
-# Online Shopping Program
+# Online Shopping Program project
 ## Introduction
 
 Shopping programs help customers choose products and know how much they need to pay. This project is a simple Java program that helps organize a shopping order and calculate its cost.

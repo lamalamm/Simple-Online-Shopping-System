@@ -1,4 +1,7 @@
 # Online Shopping Program
+## Introduction
+
+Shopping programs help customers choose products and know how much they need to pay. This project is a simple Java program that helps organize a shopping order and calculate its cost.
 
 ## 1. Problem Statement
 
@@ -27,3 +30,4 @@ Use separate methods for different tasks to keep the code clear and easier to up
 ## How to Run
 
 Open the project in NetBeans or VS Code and run `OnlineShopping.java`.
+
